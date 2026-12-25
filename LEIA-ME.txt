@@ -1,0 +1,49 @@
+PROGEST MZ — FICHEIROS SEO
+============================
+
+Este pacote contém três ficheiros para publicar no repositório GitHub Pages
+da landing page ProGest MZ.
+
+FICHEIROS
+---------
+1. sitemap.xml
+   Indica ao Google o endereço público da landing page.
+
+2. robots.txt
+   Informa os motores de pesquisa de que podem rastrear o site e indica
+   onde encontrar o sitemap.
+
+3. LEIA-ME.txt
+   Estas instruções de instalação.
+
+COMO PUBLICAR
+-------------
+1. Abra o repositório GitHub da landing page:
+   https://github.com/dinochimbua/progest-mz-landing
+
+2. Coloque os três ficheiros na raiz do repositório, ao mesmo nível do
+   ficheiro index.html. Não os coloque numa subpasta.
+
+3. Faça commit/push ou carregue os ficheiros através do site do GitHub.
+
+4. Aguarde a publicação do GitHub Pages.
+
+5. Confirme que estes endereços abrem no navegador:
+   https://dinochimbua.github.io/progest-mz-landing/robots.txt
+   https://dinochimbua.github.io/progest-mz-landing/sitemap.xml
+
+6. No Google Search Console, seleccione a propriedade:
+   https://dinochimbua.github.io/progest-mz-landing/
+
+7. Abra "Sitemaps", introduza:
+   sitemap.xml
+   e clique em "Enviar".
+
+NOTAS IMPORTANTES
+-----------------
+- A página inicial já foi submetida para indexação. O sitemap é um apoio
+  adicional à descoberta e rastreio; não garante indexação nem posição.
+- Mantenha a meta tag google-site-verification no <head> do index.html.
+- Não altere nem substitua a configuração da propriedade Docu Fácil.
+- Se mudar o endereço público da landing page, actualize os endereços
+  neste sitemap.xml e neste robots.txt.
