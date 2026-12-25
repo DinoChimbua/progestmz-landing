@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dinochimbua.github.io/progest-mz-landing/sitemap.xml
+Sitemap: https://dinochimbua.github.io/progestmz-landing/sitemap.xml

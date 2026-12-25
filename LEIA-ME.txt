@@ -1,49 +1,41 @@
-PROGEST MZ — FICHEIROS SEO
-============================
+PROGEST MZ — CORRECÇÃO DOS FICHEIROS SEO
+==========================================
 
-Este pacote contém três ficheiros para publicar no repositório GitHub Pages
-da landing page ProGest MZ.
+ATENÇÃO: O endereço correcto do repositório publicado, conforme a
+propriedade verificada no Google Search Console, é:
 
-FICHEIROS
----------
-1. sitemap.xml
-   Indica ao Google o endereço público da landing page.
+https://dinochimbua.github.io/progestmz-landing/
 
-2. robots.txt
-   Informa os motores de pesquisa de que podem rastrear o site e indica
-   onde encontrar o sitemap.
+O erro anterior aconteceu porque o sitemap/robots.txt apontava para
+"progest-mz-landing" (com hífen entre progest e mz), enquanto o nome
+correcto é "progestmz-landing" (sem esse hífen).
 
-3. LEIA-ME.txt
-   Estas instruções de instalação.
+INSTALAÇÃO
+----------
+1. Abra o repositório GitHub que contém o index.html da landing page.
+2. Na raiz do repositório, substitua os ficheiros sitemap.xml e robots.txt
+   pelos ficheiros deste pacote.
+3. Mantenha o LEIA-ME.txt na raiz, se desejar.
+4. Faça commit das alterações e aguarde a publicação do GitHub Pages.
 
-COMO PUBLICAR
--------------
-1. Abra o repositório GitHub da landing page:
-   https://github.com/dinochimbua/progest-mz-landing
+TESTE
+-----
+Depois da publicação, abra:
 
-2. Coloque os três ficheiros na raiz do repositório, ao mesmo nível do
-   ficheiro index.html. Não os coloque numa subpasta.
+https://dinochimbua.github.io/progestmz-landing/
+https://dinochimbua.github.io/progestmz-landing/robots.txt
+https://dinochimbua.github.io/progestmz-landing/sitemap.xml
 
-3. Faça commit/push ou carregue os ficheiros através do site do GitHub.
+O primeiro endereço deve mostrar a landing page, o segundo as regras
+de rastreamento e o terceiro um XML com a URL da landing page.
 
-4. Aguarde a publicação do GitHub Pages.
+GOOGLE SEARCH CONSOLE
+---------------------
+Na propriedade https://dinochimbua.github.io/progestmz-landing/
+abra Indexação > Sitemaps. Se a submissão antiga continuar com erro,
+remova apenas a submissão antiga do sitemap (não a propriedade) e envie:
 
-5. Confirme que estes endereços abrem no navegador:
-   https://dinochimbua.github.io/progest-mz-landing/robots.txt
-   https://dinochimbua.github.io/progest-mz-landing/sitemap.xml
+sitemap.xml
 
-6. No Google Search Console, seleccione a propriedade:
-   https://dinochimbua.github.io/progest-mz-landing/
-
-7. Abra "Sitemaps", introduza:
-   sitemap.xml
-   e clique em "Enviar".
-
-NOTAS IMPORTANTES
------------------
-- A página inicial já foi submetida para indexação. O sitemap é um apoio
-  adicional à descoberta e rastreio; não garante indexação nem posição.
-- Mantenha a meta tag google-site-verification no <head> do index.html.
-- Não altere nem substitua a configuração da propriedade Docu Fácil.
-- Se mudar o endereço público da landing page, actualize os endereços
-  neste sitemap.xml e neste robots.txt.
+Aguarde o Google voltar a processar o ficheiro. A submissão não garante
+indexação imediata.
