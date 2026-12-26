@@ -1,41 +1,23 @@
-PROGEST MZ — CORRECÇÃO DOS FICHEIROS SEO
-==========================================
+PROGEST MZ — ÍCONES DO SITE
 
-ATENÇÃO: O endereço correcto do repositório publicado, conforme a
-propriedade verificada no Google Search Console, é:
-
-https://dinochimbua.github.io/progestmz-landing/
-
-O erro anterior aconteceu porque o sitemap/robots.txt apontava para
-"progest-mz-landing" (com hífen entre progest e mz), enquanto o nome
-correcto é "progestmz-landing" (sem esse hífen).
+Ficheiros incluídos:
+favicon.ico, favicon-16.png, favicon-32.png, favicon-48.png,
+apple-touch-icon.png, icon-192.png e icon-512.png.
 
 INSTALAÇÃO
-----------
-1. Abra o repositório GitHub que contém o index.html da landing page.
-2. Na raiz do repositório, substitua os ficheiros sitemap.xml e robots.txt
-   pelos ficheiros deste pacote.
-3. Mantenha o LEIA-ME.txt na raiz, se desejar.
-4. Faça commit das alterações e aguarde a publicação do GitHub Pages.
+1. Envie todos os ficheiros de imagem para a raiz do repositório,
+   na mesma pasta do index.html.
+2. Dentro da secção <head> do index.html, adicione:
 
-TESTE
------
-Depois da publicação, abra:
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-https://dinochimbua.github.io/progestmz-landing/
-https://dinochimbua.github.io/progestmz-landing/robots.txt
-https://dinochimbua.github.io/progestmz-landing/sitemap.xml
+3. Guarde as alterações e publique no GitHub Pages.
+4. Teste:
+https://dinochimbua.github.io/progestmz-landing/favicon.ico
 
-O primeiro endereço deve mostrar a landing page, o segundo as regras
-de rastreamento e o terceiro um XML com a URL da landing page.
-
-GOOGLE SEARCH CONSOLE
----------------------
-Na propriedade https://dinochimbua.github.io/progestmz-landing/
-abra Indexação > Sitemaps. Se a submissão antiga continuar com erro,
-remova apenas a submissão antiga do sitemap (não a propriedade) e envie:
-
-sitemap.xml
-
-Aguarde o Google voltar a processar o ficheiro. A submissão não garante
-indexação imediata.
+O Google poderá demorar a actualizar o ícone nos resultados. A inclusão
+do favicon não garante que apareça imediatamente; o Google volta a rastrear
+a página e aplica os seus critérios próprios.
